@@ -86,5 +86,7 @@ Don't forget to leave a star ⭐️ for this project!
 Crafted with ♥ by @sanjay-kv.
 
 [Back to Top](#stackoverflow-analysis-guidelines)
+# Stackoverflow Analysis
 
+This project analyzes StackOverflow Developer Survey data and builds a salary prediction model.
 Here's a link to the project wiki: [Stackoverflow Analysis Wiki](https://github.com/tech-hardik/Stackoverflow-Analysis/wiki)
